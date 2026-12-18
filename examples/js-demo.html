@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JavaScript Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 1rem; }
+        #error { color: #b91c1c; }
+        #greeting { font-weight: bold; color: #0f766e; }
+    </style>
+</head>
+<body>
+    <h1>JavaScript demo</h1>
+
+    <h2>1. Greeting with validation</h2>
+    <label for="nameInput">Your name</label>
+    <input type="text" id="nameInput">
+    <button id="greetBtn">Greet me</button>
+    <p id="error"></p>
+    <p id="greeting"></p>
+
+    <h2>2. Counter</h2>
+    <p>Count: <span id="count">0</span></p>
+    <button id="plusBtn">Add 1</button>
+    <button id="resetBtn">Reset</button>
+
+    <script>
+        // Part 1: greeting
+        var nameInput = document.getElementById("nameInput");
+        var error = document.getElementById("error");
+        var greeting = document.getElementById("greeting");
+
+        document.getElementById("greetBtn").addEventListener("click", function () {
+            var name = nameInput.value.trim();
+            if (name.length < 2) {
+                error.textContent = "Please enter at least 2 characters.";
+                greeting.textContent = "";
+            } else {
+                error.textContent = "";
+                greeting.textContent = "Hello, " + name + "!";
+            }
+        });
+
+        // Part 2: counter
+        var count = 0;
+        var countText = document.getElementById("count");
+
+        document.getElementById("plusBtn").addEventListener("click", function () {
+            count = count + 1;
+            countText.textContent = count;
+        });
+
+        document.getElementById("resetBtn").addEventListener("click", function () {
+            count = 0;
+            countText.textContent = count;
+        });
+    </script>
+</body>
+</html>

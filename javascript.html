@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JavaScript | Sarmila Raymajhi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Sarmila Raymajhi</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="fullstack.html">Full Stack</a>
+            <a href="html.html">HTML</a>
+            <a href="css.html">CSS</a>
+            <a href="bootstrap.html">Bootstrap</a>
+            <a href="javascript.html">JavaScript</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>JavaScript</h2>
+        <p>JavaScript is a programming language that makes web pages interactive. It can react to clicks, check what a
+            user types, and change the page without reloading it.</p>
+
+        <h3>What JavaScript can do</h3>
+        <ul>
+            <li>Respond to events such as clicks and key presses.</li>
+            <li>Change the content of the page (the DOM).</li>
+            <li>Check form input before it is sent.</li>
+            <li>Store values in variables and use functions and conditions.</li>
+        </ul>
+        <h3>Working example</h3>
+        <p><a href="examples/js-demo.html">Open the JavaScript demo page</a></p>
+
+        <h3>How the example works</h3>
+        <p>The demo page shows these JavaScript features:</p>
+        <ul>
+            <li>Greeting with validation: when the Greet me button is clicked, the code reads the text from the input
+                box. If the name is shorter than 2 characters, it shows a red error message. Otherwise, it shows "Hello"
+                and the name.</li>
+            <li>Counter: a variable called count stores a number. Each click on Add 1 increases it by one and updates
+                the page. The Reset button sets it back to 0.</li>
+            <li>DOM: document.getElementById finds elements on the page, and textContent changes the text shown.</li>
+            <li>Events: addEventListener runs a function when a button is clicked.</li>
+            <li>Conditions: if / else decides what to do depending on the input.</li>
+        </ul>
+
+        <h3>Key code</h3>
+        <pre>
+document.getElementById("plusBtn").addEventListener("click", function () {
+    count = count + 1;
+    countText.textContent = count;
+});
+</pre>
+    </main>
+
+    <footer>
+        <p>CET138 Full Stack Development, Assignment 1</p>
+    </footer>
+</body>
+
+</html>

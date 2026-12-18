@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSS | Sarmila Raymajhi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Sarmila Raymajhi</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="fullstack.html">Full Stack</a>
+            <a href="html.html">HTML</a>
+            <a href="css.html">CSS</a>
+            <a href="bootstrap.html">Bootstrap</a>
+            <a href="javascript.html">JavaScript</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>CSS</h2>
+        <p>CSS stands for Cascading Style Sheets. It is used to style a web page, for example colours, fonts, spacing
+            and layout. HTML gives the page its structure, and CSS makes it look good.</p>
+
+        <h3>Parts of a CSS rule</h3>
+        <pre>
+p {
+    color: blue;
+    font-size: 18px;
+}
+    </pre>
+        <ul>
+            <li>The selector (p) chooses which elements to style.</li>
+            <li>The property (color) says what to change.</li>
+            <li>The value (blue) says how to change it.</li>
+        </ul>
+        <h3>Working example</h3>
+        <p><a href="examples/css-demo.html">Open the CSS demo page</a></p>
+
+        <h3>How the example works</h3>
+        <p>The demo page shows these CSS features:</p>
+        <ul>
+            <li>CSS variables: the main colour is stored once as --brand and reused with var(--brand).</li>
+            <li>Flexbox: the navigation bar uses display: flex and justify-content: space-between to spread the links in
+                a row.</li>
+            <li>Grid: the cards use display: grid with repeat(auto-fit, minmax(10rem, 1fr)), so the number of columns
+                changes with the screen width.</li>
+            <li>Hover and transition: when the mouse is over a card, it moves up smoothly.</li>
+            <li>Media query: on screens narrower than 600px, the navigation links stack in a column.</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>CET138 Full Stack Development, Assignment 1</p>
+    </footer>
+</body>
+
+</html>

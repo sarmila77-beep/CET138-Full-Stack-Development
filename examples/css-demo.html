@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSS Demo</title>
+    <style>
+        /* Colours stored as variables */
+        :root {
+            --brand: #0f766e;
+            --text: #1e293b;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: var(--text);
+        }
+
+        /* Flexbox navigation bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--brand);
+            padding: 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 1rem;
+        }
+
+        /* Grid for the cards */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+            gap: 1rem;
+        }
+
+        .card {
+            background: #f1f5f9;
+            padding: 1rem;
+            border-top: 5px solid var(--brand);
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+
+        /* Hover effect */
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Smaller screens: stack the navigation bar */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="#">CSS Demo</a>
+        <a href="#">Home</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <h1>Layout and styling</h1>
+        <p>This page shows flexbox, grid, hover effects and a responsive layout.</p>
+        <section class="gallery">
+            <article class="card">
+                <h3>Flexbox</h3>
+                <p>Lays out items in a row.</p>
+            </article>
+            <article class="card">
+                <h3>Grid</h3>
+                <p>Lays out items in rows and columns.</p>
+            </article>
+            <article class="card">
+                <h3>Variables</h3>
+                <p>Store a colour once and reuse it.</p>
+            </article>
+            <article class="card">
+                <h3>Transitions</h3>
+                <p>Make hover effects smooth.</p>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>

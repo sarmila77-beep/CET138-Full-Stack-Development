@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML Demo</title>
+</head>
+
+<body>
+    <header>
+        <h1>Kathmandu Coffee Club</h1>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#join">Join</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="menu">
+            <h2>Our menu</h2>
+            <p>A small cafe serving locally roasted coffee.</p>
+            <h3>Drinks and prices</h3>
+            <table border="1">
+                <tr>
+                    <th>Drink</th>
+                    <th>Price (NPR)</th>
+                </tr>
+                <tr>
+                    <td>Espresso</td>
+                    <td>150</td>
+                </tr>
+                <tr>
+                    <td>Latte</td>
+                    <td>250</td>
+                </tr>
+                <tr>
+                    <td>Masala tea</td>
+                    <td>120</td>
+                </tr>
+            </table>
+
+            <h3>How to order</h3>
+            <ol>
+                <li>Pick a drink.</li>
+                <li>Pay at the counter.</li>
+                <li>Wait for your name.</li>
+            </ol>
+        </section>
+        <section id="join">
+            <h2>Join the club</h2>
+            <form action="#" method="post">
+                <label for="name">Full name</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="fav">Favourite drink</label><br>
+                <select id="fav" name="fav">
+                    <option>Espresso</option>
+                    <option>Latte</option>
+                    <option>Masala tea</option>
+                </select><br><br>
+
+                <p>Preferred visit time:</p>
+                <label><input type="radio" name="time" value="morning" checked> Morning</label>
+                <label><input type="radio" name="time" value="afternoon"> Afternoon</label><br><br>
+
+                <label><input type="checkbox" required> I agree to the newsletter</label><br><br>
+
+                <button type="submit">Join now</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>HTML demo page for CET138</p>
+    </footer>
+</body>
+
+</html>
